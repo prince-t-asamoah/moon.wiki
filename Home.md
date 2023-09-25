@@ -11,8 +11,9 @@ This document outlines the project scope, objectives, and requirements for the d
 * API: Application Programming Interface
 
 ## 1.4 References
-[Project Kickoff Meeting Notes - September 2023]
-[Online Task Management Application Design Documents - Version 1.0]
+* Project Kickoff Meeting Notes - September 2023
+* Online Task Management Application Design Documents - Version 1.0
+
 This introduction sets the stage for the rest of the document, explaining its purpose, and scope, and providing references to related project materials. You can customize it further to align with your specific project's context and needs.
 
 
