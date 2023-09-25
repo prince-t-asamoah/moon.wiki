@@ -1,5 +1,5 @@
 ## Table of Contents
-1. Introduction
+[Introduction](https://github.com/prince-t-asamoah/task-management-app/wiki/Home/_edit#1-introduction)
 2. Project Scope
 3. Functional Requirements
 4. Non-Functional Requirements
