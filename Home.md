@@ -6,9 +6,9 @@ The Software Requirements Specification (SRS) document serves as a comprehensive
 This document outlines the project scope, objectives, and requirements for the development of the Online Task Management Application. It provides a clear understanding of the system's functionality, its intended users, and the technology stack that will be employed.
 
 ## 1.3 Definitions, Acronyms, and Abbreviations
-SRS: Software Requirements Specification
-UI: User Interface
-API: Application Programming Interface
+* SRS: Software Requirements Specification
+* UI: User Interface
+* API: Application Programming Interface
 
 ## 1.4 References
 [Project Kickoff Meeting Notes - September 2023]
