@@ -1,5 +1,5 @@
 # 1. Introduction
-1.1 Purpose of the Document
+## 1.1 Purpose of the Document
 The Software Requirements Specification (SRS) document serves as a comprehensive guide and reference for the development of the Online Task Management Application. Its primary purpose is to define the functional and non-functional requirements, system architecture, user interface design, and testing criteria for the application.
 
 ## 1.2 Scope of the Document
